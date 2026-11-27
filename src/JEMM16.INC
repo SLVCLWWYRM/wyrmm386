@@ -5,8 +5,8 @@ if ?INTEGRATED
 NAMEEXE equ <"JEMMEX">
 NAMEMOD equ <"JemmEx">
 else
-NAMEEXE equ <"JEMM386">
-NAMEMOD equ <"Jemm386">
+NAMEEXE equ <"WYRMM386">
+NAMEMOD equ <"WYRMM386">
 endif
 
 ;--- modes for mainex()
