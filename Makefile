@@ -41,7 +41,7 @@
 #   nmake debug=1 dbgopt=-D?VCPIDBG=1
 # This will enable VCPI related displays. For more switches, see DEBUG32.INC.
 
-NAME1=JEMM386
+NAME1=WYRMM386
 NAME2=JEMMEX
 NAME3=JEMMEXL
 
