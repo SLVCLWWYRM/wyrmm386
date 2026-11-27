@@ -32,7 +32,7 @@ endif
 ?I15RESNOSCAN equ 0	;1=don't scan regions marked as reserved by Int 15h, ax=e820
 CPUID1_PSE36 equ 17
 
-NAMEGEN equ <"Jemm">
+NAMEGEN equ <"WYRMM386">
 
 EMS_MAX_PAGES_ALLOWED equ 2048	;std=2048 ( 2048 * 16kB = 32768 kB )
 
@@ -134,7 +134,7 @@ szError		DB 'Error',07H,0
 szWarning	DB 'Warning',0
 szOn		DB "On",0
 szOff		DB "Off",0
-szStartup	DB "%j v", @CatStr(!",%?VERSIONHIGH,!"), ".", @CatStr(!",%?VERSIONLOW,!")," [", @CatStr(!",%@Date,!"), "]",LF,0
+szStartup	DB "WYRMDOS %j v", @CatStr(!",%?VERSIONHIGH,!"), ".", @CatStr(!",%?VERSIONLOW,!")," [", @CatStr(!",%@Date,!"), "]  -  WYRM UMB/EMS/VCPI  (fork of Jemm)",LF,0
 szCopyRight	DB '%j. Parts (c) tom ehlert 2001-2006 c''t/H. Albrecht 1990',LF,0
 
 szHelp label byte
